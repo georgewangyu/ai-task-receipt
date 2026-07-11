@@ -1,0 +1,38 @@
+{
+  "name": "ai-task-receipt",
+  "version": "0.1.0",
+  "description": "Run tasks through authenticated AI coding CLIs and save comparable runtime and verification receipts.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/georgewangyu/ai-task-receipt.git"
+  },
+  "keywords": [
+    "ai-agents",
+    "benchmarking",
+    "codex",
+    "claude-code",
+    "gemini-cli",
+    "developer-tools"
+  ],
+  "type": "module",
+  "bin": {
+    "ai-receipt": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/cli.js && node --check src/providers.js && node --check src/receipt.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "src",
+    "docs",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "ROADMAP.md"
+  ]
+}
